@@ -359,6 +359,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 .skill-tags span{font-weight:500;}
 @media(max-width:600px){.skills-title{gap:10px;}.skills-title-icon{width:40px;height:40px;flex-basis:40px;border-radius:12px;}.skills-title-icon svg{width:21px;height:21px;}.skill-group .skill-icon{width:44px;height:44px;flex-basis:44px;}.skill-group .skill-icon svg{width:23px;height:23px;}}
 @media(prefers-reduced-motion:reduce){.skill-group:hover{transform:none;}}
+/* Sequential name entrance: all letters reserve their final space */
+.animated-name{animation:none;}
+.name-word{display:inline-block;white-space:nowrap;}
+.name-letter{display:inline-block;animation:nameLetterIn .55s cubic-bezier(.2,.8,.25,1) both;animation-delay:calc(.3s + var(--i) * .055s);}
+@keyframes nameLetterIn{0%{opacity:0;transform:translateY(.20em);filter:blur(3px);}100%{opacity:1;transform:translateY(0);filter:blur(0);}}
+@media(prefers-reduced-motion:reduce){.name-letter{animation:none!important;opacity:1;transform:none;filter:none;}}
 </style>
 </head>
 <body>
@@ -396,7 +402,7 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 
   <div class="hero-content">
     <div class="hero-badge">ECE Graduate · Backend &amp; AI Engineering</div>
-    <h1 class="hero-name">Syed Khaja<br/><span class="hl">Nayab Rasool</span></h1>
+    <h1 class="hero-name animated-name" aria-label="Syed Khaja Nayab Rasool"><span aria-hidden="true"><span class="name-word"><span class="name-letter" style="--i:0">S</span><span class="name-letter" style="--i:1">y</span><span class="name-letter" style="--i:2">e</span><span class="name-letter" style="--i:3">d</span></span> <span class="name-word"><span class="name-letter" style="--i:4">K</span><span class="name-letter" style="--i:5">h</span><span class="name-letter" style="--i:6">a</span><span class="name-letter" style="--i:7">j</span><span class="name-letter" style="--i:8">a</span></span><br/><span class="hl"><span class="name-word"><span class="name-letter" style="--i:9">N</span><span class="name-letter" style="--i:10">a</span><span class="name-letter" style="--i:11">y</span><span class="name-letter" style="--i:12">a</span><span class="name-letter" style="--i:13">b</span></span> <span class="name-word"><span class="name-letter" style="--i:14">R</span><span class="name-letter" style="--i:15">a</span><span class="name-letter" style="--i:16">s</span><span class="name-letter" style="--i:17">o</span><span class="name-letter" style="--i:18">o</span><span class="name-letter" style="--i:19">l</span></span></span></span></h1>
     <p class="hero-role">Backend Developer · <strong>Python, FastAPI &amp; Voice AI</strong></p>
     <div class="hero-chips">
       <div class="hero-chip-row">
