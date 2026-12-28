@@ -342,6 +342,23 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
   .su,.sl,.sr,.sd{opacity:1 !important;transform:none !important;}
   .cursor-dot{display:none;}
 }
+/* Icon-led Skills section */
+.skills-title{display:flex;align-items:center;gap:14px;}
+.skills-title-icon{width:48px;height:48px;flex:0 0 48px;display:grid;place-items:center;border-radius:15px;background:linear-gradient(145deg,#01579b,#29b6f6);color:white;box-shadow:0 8px 24px rgba(2,119,189,.22);}
+.skills-title-icon svg{width:25px;height:25px;}
+.skill-group-heading{display:flex;align-items:center;gap:14px;margin-bottom:18px;}
+.skill-group .skill-icon{width:50px;height:50px;flex:0 0 50px;margin:0;border-radius:14px;color:white;box-shadow:0 6px 16px rgba(1,87,155,.18);background:linear-gradient(145deg,#01579b,#29b6f6);}
+.skill-group .skill-icon-2{background:linear-gradient(145deg,#01608f,#20a4c6);}
+.skill-group .skill-icon-3{background:linear-gradient(145deg,#124779,#638cda);}
+.skill-group .skill-icon-4{background:linear-gradient(145deg,#087166,#2cae9b);}
+.skill-group .skill-icon-5{background:linear-gradient(145deg,#405376,#7c9dc8);}
+.skill-group .skill-icon-6{background:linear-gradient(145deg,#025c97,#4caed6);}
+.skill-group h3{margin:0;font-size:1.23rem;}
+.skill-group{position:relative;transition:box-shadow .3s,transform .3s,border-color .3s;}
+.skill-group:hover{transform:translateY(-4px);border-color:rgba(2,119,189,.4);box-shadow:0 16px 32px rgba(1,87,155,.15);}
+.skill-tags span{font-weight:500;}
+@media(max-width:600px){.skills-title{gap:10px;}.skills-title-icon{width:40px;height:40px;flex-basis:40px;border-radius:12px;}.skills-title-icon svg{width:21px;height:21px;}.skill-group .skill-icon{width:44px;height:44px;flex-basis:44px;}.skill-group .skill-icon svg{width:23px;height:23px;}}
+@media(prefers-reduced-motion:reduce){.skill-group:hover{transform:none;}}
 </style>
 </head>
 <body>
@@ -456,16 +473,16 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offse
 <section id="skills">
   <div class="sec">
     <p class="sec-label su">Technical Arsenal</p>
-    <h2 class="sec-title su d1">My <em>Skills</em></h2>
+    <h2 class="sec-title su d1 skills-title"><span class="skills-title-icon"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M17.5 13v9m-4.5-4.5h9"/></svg></span><span>My <em>Skills</em></span></h2>
     <div class="bar su d1"></div>
     <p class="section-intro su d1">Technologies I work with, plus the AI concepts I am actively learning.</p>
     <div class="skills-grid grouped-skills">
-      <article class="skill-group su d1"><div class="skill-icon" aria-hidden="true">⌨</div><h3>Programming</h3><div class="skill-tags"><span>Python</span><span>Java (Core &amp; Advanced)</span><span>OOP &amp; Design Principles</span><span>Collections &amp; Multithreading</span><span>DSA fundamentals</span></div></article>
-      <article class="skill-group su d2"><div class="skill-icon" aria-hidden="true">⚡</div><h3>Backend &amp; APIs</h3><div class="skill-tags"><span>FastAPI</span><span>Django REST Framework</span><span>REST APIs</span><span>SQLAlchemy</span><span>JWT &amp; OAuth 2.0</span></div></article>
-      <article class="skill-group su d3"><div class="skill-icon" aria-hidden="true">🎙</div><h3>AI &amp; Voice</h3><div class="skill-tags"><span>Pipecat</span><span>Voice AI</span><span>WebRTC</span><span>VAD / STT / TTS</span><span>LLMs &amp; Function Calling</span><span>RAG fundamentals</span></div></article>
-      <article class="skill-group su d4"><div class="skill-icon" aria-hidden="true">▤</div><h3>Databases</h3><div class="skill-tags"><span>MySQL &amp; SQL</span><span>MongoDB</span><span>Database modelling</span><span>Vector DB fundamentals</span></div></article>
-      <article class="skill-group su d1"><div class="skill-icon" aria-hidden="true">⚙</div><h3>Developer Tools</h3><div class="skill-tags"><span>Git &amp; GitHub</span><span>Docker fundamentals</span><span>Postman &amp; Swagger</span><span>Alembic</span><span>Debugging &amp; Exception Handling</span></div></article>
-      <article class="skill-group su d2"><div class="skill-icon" aria-hidden="true">🌐</div><h3>Web Development</h3><div class="skill-tags"><span>HTML &amp; CSS</span><span>JavaScript fundamentals</span><span>Responsive interfaces</span></div></article>
+      <article class="skill-group su d1"><header class="skill-group-heading"><div class="skill-icon skill-icon-1" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m8 6-6 6 6 6m8-12 6 6-6 6m-3-14-2 16"/></svg></div><h3>Programming</h3></header><div class="skill-tags"><span>Python</span><span>Java (Core &amp; Advanced)</span><span>OOP &amp; Design Principles</span><span>Collections &amp; Multithreading</span><span>DSA fundamentals</span></div></article>
+      <article class="skill-group su d2"><header class="skill-group-heading"><div class="skill-icon skill-icon-2" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M11 7h6m-6 10h6"/></svg></div><h3>Backend &amp; APIs</h3></header><div class="skill-tags"><span>FastAPI</span><span>Django REST Framework</span><span>REST APIs</span><span>SQLAlchemy</span><span>JWT &amp; OAuth 2.0</span></div></article>
+      <article class="skill-group su d3"><header class="skill-group-heading"><div class="skill-icon skill-icon-3" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3m-3 0h6M2 8v5m20-5v5"/></svg></div><h3>AI &amp; Voice</h3></header><div class="skill-tags"><span>Pipecat</span><span>Voice AI</span><span>WebRTC</span><span>VAD / STT / TTS</span><span>LLMs &amp; Function Calling</span><span>RAG fundamentals</span></div></article>
+      <article class="skill-group su d4"><header class="skill-group-heading"><div class="skill-icon skill-icon-4" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7"/></svg></div><h3>Databases</h3></header><div class="skill-tags"><span>MySQL &amp; SQL</span><span>MongoDB</span><span>Database modelling</span><span>Vector DB fundamentals</span></div></article>
+      <article class="skill-group su d1"><header class="skill-group-heading"><div class="skill-icon skill-icon-5" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M14 7a5 5 0 0 0-6.5-5l3 3-3 3-3-3A5 5 0 0 0 10 12L3 19a2 2 0 0 0 3 3l7-7a5 5 0 0 0 6-6l-3 3-3-3Z"/></svg></div><h3>Developer Tools</h3></header><div class="skill-tags"><span>Git &amp; GitHub</span><span>Docker fundamentals</span><span>Postman &amp; Swagger</span><span>Alembic</span><span>Debugging &amp; Exception Handling</span></div></article>
+      <article class="skill-group su d2"><header class="skill-group-heading"><div class="skill-icon skill-icon-6" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18M5.5 6.5h13m-13 11h13"/></svg></div><h3>Web Development</h3></header><div class="skill-tags"><span>HTML &amp; CSS</span><span>JavaScript fundamentals</span><span>Responsive interfaces</span></div></article>
     </div>
   </div>
 </section>
