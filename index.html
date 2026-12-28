@@ -3,7 +3,15 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Syed Khaja Nayab Rasool – Portfolio</title>
+<title>Syed Khaja Nayab Rasool | Backend &amp; Voice AI Developer</title>
+<meta name="description" content="Portfolio of Syed Khaja Nayab Rasool, backend developer and Voice AI intern with experience in Python, FastAPI, Java, REST APIs and conversational AI."/>
+<meta property="og:title" content="Syed Khaja Nayab Rasool | Backend &amp; Voice AI Developer"/>
+<meta property="og:description" content="Explore my backend projects, Voice AI internship and technical skills."/>
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://syed-khaja123.github.io/"/>
+<meta property="og:image" content="https://syed-khaja123.github.io/My_Profile.jpeg"/>
+<meta name="twitter:card" content="summary"/>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2301579b'/%3E%3Cpath d='M9 38Q21 22 32 38T55 38V51H9Z' fill='%234fc3f7'/%3E%3Ccircle cx='45' cy='18' r='8' fill='%23ffca28'/%3E%3Ctext x='13' y='32' font-size='17' font-weight='bold' fill='white' font-family='Arial'%3ESK%3C/text%3E%3C/svg%3E"/>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet"/>
 <style>
 :root {
@@ -267,6 +275,73 @@ footer{background:#011e33;color:rgba(255,255,255,.4);text-align:center;padding:2
   .hero-btns{flex-direction:column;align-items:center;}
   .proj-grid{grid-template-columns:1fr;}
 }
+/* Recruiter-focused polish and responsive/accessibility improvements */
+section[id]{scroll-margin-top:70px;}
+.hero-content{width:min(100%,1000px);padding-left:20px;padding-right:20px;}
+.hero-name{color:var(--abyss);font-size:clamp(2.75rem,7.2vw,6rem);}
+.hero-name .hl{color:#083b5d;}
+.hero-badge{color:#073654;background:rgba(255,255,255,.72);border:1px solid rgba(255,255,255,.68);}
+.hero-role{color:#073654;font-weight:600;}
+.hero-role strong{color:#073654;font-weight:700;}
+.hero-chip-row .chip{background:rgba(1,42,74,.68);border-color:rgba(255,255,255,.4);color:#fff;}
+.btn-ghost{background:rgba(1,42,74,.55);color:#fff;}
+.nav-toggle{display:none;align-items:center;gap:7px;background:rgba(255,255,255,.88);color:var(--deep);border:1px solid rgba(2,119,189,.2);border-radius:12px;padding:9px 12px;font:600 .85rem 'DM Sans',sans-serif;cursor:pointer;}
+a:focus-visible,button:focus-visible{outline:3px solid var(--gold);outline-offset:4px;}
+.section-intro{font-size:1rem;line-height:1.75;color:var(--mid);max-width:740px;margin:-28px 0 30px;}
+.grouped-skills{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;}
+.skill-group{border:1px solid rgba(2,119,189,.18);border-radius:22px;padding:25px 23px;background:rgba(255,255,255,.82);box-shadow:0 10px 24px rgba(1,87,155,.07);}
+.skill-icon{background:rgba(2,119,189,.11);color:var(--deep);font-size:1.3rem;width:42px;height:42px;display:grid;place-items:center;border-radius:12px;margin-bottom:12px;}
+.skill-group h3{font-family:'Playfair Display',serif;font-size:1.18rem;color:var(--text);margin-bottom:14px;}
+.skill-tags{display:flex;flex-wrap:wrap;gap:7px;}
+.skill-tags span{display:inline-block;padding:6px 9px;border-radius:9px;font-size:.77rem;background:#e7f5fc;color:#15496a;border:1px solid #cce6f3;line-height:1.3;}
+.proj-grid{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:24px;}
+.proj-card{display:flex;flex-direction:column;background:rgba(255,255,255,.9);box-shadow:0 10px 30px rgba(1,87,155,.08);}
+.proj-card:hover{transform:translateY(-5px);box-shadow:0 20px 45px rgba(2,119,189,.16);}
+.proj-thumb{height:152px;color:#fff;background:linear-gradient(135deg,#012a4a,#0277bd);font-size:inherit;}
+.project-visual{width:100%;padding:18px 22px;position:relative;z-index:1;display:flex;flex-direction:column;gap:14px;text-align:left;}
+.project-index{font-size:.7rem;font-weight:700;letter-spacing:2px;color:#b3e5fc;}
+.project-flow{display:flex;align-items:center;justify-content:center;gap:7px;}
+.flow-node{flex:1;min-width:0;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.34);border-radius:10px;color:#fff;text-align:center;padding:12px 5px;font-size:.78rem;font-weight:600;line-height:1.2;}
+.flow-arrow{color:var(--gold2);font-size:1.05rem;}
+.flow-caption{font-size:.67rem;color:#d6eef8;letter-spacing:1px;text-align:center;text-transform:uppercase;}
+.proj-body{flex:1;display:flex;flex-direction:column;padding:24px;}
+.proj-title{font-size:1.25rem;margin:0 0 8px;}
+.proj-stack{color:var(--deep);line-height:1.5;letter-spacing:0;}
+.proj-points{margin-bottom:20px;}
+.proj-result{margin-top:auto;}
+.result-txt{font-weight:600;color:var(--deep);}
+.project-profile{text-align:center;margin-top:32px;}
+.profile-link{display:inline-block;padding:12px 20px;background:var(--deep);color:white;text-decoration:none;font-weight:600;border-radius:30px;}
+.profile-link:hover{background:var(--ocean);}
+@media(max-width:900px){
+  .nav-toggle{display:inline-flex;}
+  .nav-links{display:none;position:absolute;top:100%;left:12px;right:12px;flex-direction:column;gap:0;background:#fff;padding:10px;border-radius:14px;box-shadow:0 14px 38px rgba(1,42,74,.2);max-height:70vh;overflow:auto;}
+  .nav-links.is-open{display:flex;}
+  .nav-links a,nav.scrolled .nav-links a{display:block;padding:12px 14px;color:var(--deep);}
+  .nav-links a::after{display:none;}
+  .grouped-skills{grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:600px){
+  .hero-content{padding:85px 15px 125px;}
+  .hero-name{font-size:clamp(2.5rem,9.5vw,4rem);}
+  .hero-role{font-size:.96rem;}
+  .hero-badge{font-size:.62rem;letter-spacing:1.3px;padding:6px 11px;}
+  .hero-btns{margin-top:20px;gap:9px;}
+  .hero-btns .btn{max-width:240px;padding:11px 18px;}
+  .scroll-cue{display:none;}
+  .avatar-ring{width:min(250px,75vw);height:min(250px,75vw);}
+  .grouped-skills,.proj-grid{grid-template-columns:1fr;}
+  .skill-group{padding:21px;}
+  .proj-body{padding:20px;}
+  .project-visual{padding:16px;}
+  .flow-node{font-size:.69rem;padding:10px 4px;}
+  .contact-grid{grid-template-columns:1fr;}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation: none !important;transition:none !important;scroll-behavior:auto !important;}
+  .su,.sl,.sr,.sd{opacity:1 !important;transform:none !important;}
+  .cursor-dot{display:none;}
+}
 </style>
 </head>
 <body>
@@ -276,7 +351,8 @@ footer{background:#011e33;color:rgba(255,255,255,.4);text-align:center;padding:2
 <!-- ══ NAV ══ -->
 <nav id="navbar">
   <a href="#hero" class="nav-logo">S·K·N·R</a>
-  <ul class="nav-links">
+<button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">☰ <span>Menu</span></button>
+  <ul class="nav-links" id="navLinks">
     <li><a href="#about">About</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#experience">Experience</a></li>
@@ -302,9 +378,9 @@ footer{background:#011e33;color:rgba(255,255,255,.4);text-align:center;padding:2
   <div class="bird b3">🕊</div>
 
   <div class="hero-content">
-    <div class="hero-badge">ECE Graduate · Aspiring Software Techie</div>
+    <div class="hero-badge">ECE Graduate · Backend &amp; AI Engineering</div>
     <h1 class="hero-name">Syed Khaja<br/><span class="hl">Nayab Rasool</span></h1>
-    <p class="hero-role">Java Full-Stack &amp; <strong>Python Deep Learning</strong> Developer · Hyderabad, India</p>
+    <p class="hero-role">Backend Developer · <strong>Python, FastAPI &amp; Voice AI</strong></p>
     <div class="hero-chips">
       <div class="hero-chip-row">
         <span class="chip" title="Java"><span class="chip-icon" aria-hidden="true">☕</span>Java</span>
@@ -323,9 +399,9 @@ footer{background:#011e33;color:rgba(255,255,255,.4);text-align:center;padding:2
       </div>
     </div>
     <div class="hero-btns">
-      <a href="#contact" class="btn btn-gold">Get In Touch</a>
+      <a href="#contact" class="btn btn-gold">Contact Me</a>
       <a href="#projects" class="btn btn-ghost">View Projects</a>
-      <a href="Syed Khaja_Resume.pdf" download class="btn btn-gold">📄 Download Resume </a>
+      <a href="Syed Khaja_Resume.pdf" download class="btn btn-gold">📄 Download Resume</a>
     </div>
   </div>
 
@@ -359,17 +435,17 @@ footer{background:#011e33;color:rgba(255,255,255,.4);text-align:center;padding:2
         <h2 class="sec-title su d2">Hello, I'm <em>Syed Khaja Nayab Rasool</em></h2>
         <div class="bar su d2"></div>
         <div class="summary-box su d3">
-          <p>Results-driven ECE graduate and aspiring Software Engineer with hands-on experience in Java Full-Stack Development, including Core Java, Python, MySQL and OOP principles.</p>
+          <p>ECE graduate and backend developer with hands-on experience in Python, FastAPI, Java and REST APIs, and internship exposure to real-time conversational AI at Cashapona Technologies.</p>
         </div>
         <div class="about-desc su d4">
-          <p>I've proven my ability to build scalable applications — highlighted by developing a <strong>real-time deep-learning detection system with 85.6% accuracy</strong> using YOLOv8 and a multi-module Java application with zero critical bugs.</p>
-          <p>Strong foundation in data structures, problem solving, and writing clean, maintainable code. Seeking an entry-level software engineering role to contribute to robust and scalable systems.</p>
+          <p>My projects include employee management, food ordering and student management APIs, with database modelling, authentication and role-based access. At Cashapona, I explored Python-based voice agents, Pipecat, WebRTC and LLM tool integration.</p>
+          <p>I enjoy connecting practical backend engineering with AI. I am seeking entry-level backend or AI engineering opportunities where I can build reliable applications, learn from experienced teams and solve real user problems.</p>
         </div>
         <div class="about-stats su d5">
           <div class="stat-box"><div class="stat-n" data-target="8.4" data-dec="1">8.4</div><div class="stat-l">B.Tech CGPA</div></div>
-          <div class="stat-box"><div class="stat-n" data-target="85.6" data-dec="1" data-suf="%">85.6%</div><div class="stat-l">Detection Accuracy</div></div>
+          <div class="stat-box"><div class="stat-n" data-target="5">5</div><div class="stat-l">Featured Projects</div></div>
           <div class="stat-box"><div class="stat-n" data-target="400" data-suf="+">400+</div><div class="stat-l">Training Hours</div></div>
-          <div class="stat-box"><div class="stat-n" data-target="10" data-suf="+">10+</div><div class="stat-l">Java Modules Built</div></div>
+          <div class="stat-box"><div class="stat-n" data-target="3">3</div><div class="stat-l">REST API Projects</div></div>
         </div>
       </div>
     </div>
@@ -382,22 +458,14 @@ footer{background:#011e33;color:rgba(255,255,255,.4);text-align:center;padding:2
     <p class="sec-label su">Technical Arsenal</p>
     <h2 class="sec-title su d1">My <em>Skills</em></h2>
     <div class="bar su d1"></div>
-    <div class="skills-grid">
-      <div class="sk-card su d1" style="--w:88%"><span class="sk-icon">☕</span><div class="sk-name">Java (Core &amp; Advanced)</div><div class="sk-track"><div class="sk-fill"></div></div></div>
-      <div class="sk-card su d2" style="--w:82%"><span class="sk-icon">🐍</span><div class="sk-name">Python</div><div class="sk-track"><div class="sk-fill"></div></div></div>
-      <div class="sk-card su d3" style="--w:85%"><span class="sk-icon">🗄️</span><div class="sk-name">MySQL &amp; SQL</div><div class="sk-track"><div class="sk-fill"></div></div></div>
-      <div class="sk-card su d4" style="--w:78%"><span class="sk-icon">🌐</span><div class="sk-name">HTML &amp; CSS</div><div class="sk-track"><div class="sk-fill"></div></div></div>
-      <div class="sk-card su d1" style="--w:86%"><span class="sk-icon">🧩</span><div class="sk-name">OOP &amp; Design Principles</div><div class="sk-track"><div class="sk-fill"></div></div></div>
-      <div class="sk-card su d2"><span class="sk-icon">⚡</span><div class="sk-name">FastAPI &amp; REST APIs</div><div style="font-size:.75rem;color:var(--mid);line-height:1.5">Backend API development</div></div>
-      <div class="sk-card su d3"><span class="sk-icon">🎙️</span><div class="sk-name">Pipecat &amp; Voice AI</div><div style="font-size:.75rem;color:var(--mid);line-height:1.5">Conversational voice agents</div></div>
-      <div class="sk-card su d4"><span class="sk-icon">🎧</span><div class="sk-name">WebRTC, VAD, STT &amp; TTS</div><div style="font-size:.75rem;color:var(--mid);line-height:1.5">Real-time voice pipelines</div></div>
-      <div class="sk-card su d1"><span class="sk-icon">🤖</span><div class="sk-name">LLMs &amp; Function Calling</div><div style="font-size:.75rem;color:var(--mid);line-height:1.5">Tool integration &amp; context</div></div>
-      <div class="sk-card su d2"><span class="sk-icon">🐳</span><div class="sk-name">Docker</div><div style="font-size:.75rem;color:var(--mid);line-height:1.5">Container fundamentals</div></div>
-      <div class="sk-card su d3"><span class="sk-icon">🧠</span><div class="sk-name">RAG &amp; Vector Databases</div><div style="font-size:.75rem;color:var(--mid);line-height:1.5">Foundational knowledge</div></div>
-      <div class="sk-card su d3" style="--w:73%"><span class="sk-icon">⚙️</span><div class="sk-name">Git &amp; GitHub</div><div class="sk-track"><div class="sk-fill"></div></div></div>
-      <div class="sk-card su d4" style="--w:84%"><span class="sk-icon">🧵</span><div class="sk-name">Multithreading &amp; Collections</div><div class="sk-track"><div class="sk-fill"></div></div></div>
-      <div class="sk-card su d1" style="--w:80%"><span class="sk-icon">🐛</span><div class="sk-name">Debugging &amp; Exception Handling</div><div class="sk-track"><div class="sk-fill"></div></div></div>
-      <div class="sk-card su d2" style="--w:70%"><span class="sk-icon">📐</span><div class="sk-name">DSA (In Progress)</div><div class="sk-track"><div class="sk-fill"></div></div></div>
+    <p class="section-intro su d1">Technologies I work with, plus the AI concepts I am actively learning.</p>
+    <div class="skills-grid grouped-skills">
+      <article class="skill-group su d1"><div class="skill-icon" aria-hidden="true">⌨</div><h3>Programming</h3><div class="skill-tags"><span>Python</span><span>Java (Core &amp; Advanced)</span><span>OOP &amp; Design Principles</span><span>Collections &amp; Multithreading</span><span>DSA fundamentals</span></div></article>
+      <article class="skill-group su d2"><div class="skill-icon" aria-hidden="true">⚡</div><h3>Backend &amp; APIs</h3><div class="skill-tags"><span>FastAPI</span><span>Django REST Framework</span><span>REST APIs</span><span>SQLAlchemy</span><span>JWT &amp; OAuth 2.0</span></div></article>
+      <article class="skill-group su d3"><div class="skill-icon" aria-hidden="true">🎙</div><h3>AI &amp; Voice</h3><div class="skill-tags"><span>Pipecat</span><span>Voice AI</span><span>WebRTC</span><span>VAD / STT / TTS</span><span>LLMs &amp; Function Calling</span><span>RAG fundamentals</span></div></article>
+      <article class="skill-group su d4"><div class="skill-icon" aria-hidden="true">▤</div><h3>Databases</h3><div class="skill-tags"><span>MySQL &amp; SQL</span><span>MongoDB</span><span>Database modelling</span><span>Vector DB fundamentals</span></div></article>
+      <article class="skill-group su d1"><div class="skill-icon" aria-hidden="true">⚙</div><h3>Developer Tools</h3><div class="skill-tags"><span>Git &amp; GitHub</span><span>Docker fundamentals</span><span>Postman &amp; Swagger</span><span>Alembic</span><span>Debugging &amp; Exception Handling</span></div></article>
+      <article class="skill-group su d2"><div class="skill-icon" aria-hidden="true">🌐</div><h3>Web Development</h3><div class="skill-tags"><span>HTML &amp; CSS</span><span>JavaScript fundamentals</span><span>Responsive interfaces</span></div></article>
     </div>
   </div>
 </section>
@@ -464,60 +532,85 @@ footer{background:#011e33;color:rgba(255,255,255,.4);text-align:center;padding:2
     <p class="sec-label su">What I've Built</p>
     <h2 class="sec-title su d1">Featured <em>Projects</em></h2>
     <div class="bar su d1"></div>
+    <p class="section-intro su d1">A selection of backend services, AI applications and Java projects. Each visual summarizes the project workflow.</p>
     <div class="proj-grid">
-
-      <div class="proj-card sd d1">
-        <div class="proj-thumb pt2">👥</div>
-        <div class="proj-body">
-          <div class="proj-title">Employee Management Services</div>
-          <div class="proj-stack">Python · FastAPI · SQLAlchemy · MySQL · OAuth 2.0 · JWT</div>
-          <ul class="proj-points">
-            <li>Developed a REST API backend for employee management using FastAPI, SQLAlchemy and MySQL.</li>
-            <li>Implemented GitHub OAuth 2.0 login with Authlib, including verified email retrieval, user account lookup and JWT access token generation.</li>
-            <li>Designed role-based access workflows for Admin, HR and Employee, and explored Auth0 integration for identity and access management.</li>
-          </ul>
-          <div class="proj-result">
-            <span class="result-icon">🔐</span>
-            <span class="result-txt">Backend APIs · GitHub OAuth login · JWT authentication</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="proj-card sd d2">
-        <div class="proj-thumb pt1">🛣️</div>
-        <div class="proj-body">
-          <div class="proj-title">Road Damage Detection System</div>
-          <div class="proj-stack">Python · YOLOv8 · OpenCV</div>
-          <ul class="proj-points">
-            <li>Built end-to-end pipeline to classify crack patterns and pothole types from live video feeds in real time.</li>
-            <li>Implemented image segmentation &amp; feature extraction; trained and fine-tuned YOLOv8 on a custom-labelled road damage dataset.</li>
-            <li>Enables scalable, automated infrastructure monitoring without manual inspection.</li>
-          </ul>
-          <div class="proj-result">
-            <span class="result-icon">🎯</span>
-            <span class="result-txt">85.6% detection accuracy · 4+ damage categories classified</span>
-          </div>
-        </div>
-      </div>
-
-      <div class="proj-card sd d3">
-        <div class="proj-thumb pt2">🎮</div>
-        <div class="proj-body">
-          <div class="proj-title">Game-Hub Console Application</div>
-          <div class="proj-stack">Java · OOP · Collections Framework · Exception Handling</div>
-          <ul class="proj-points">
-            <li>Designed a modular console app integrating multiple mini-games, a movie booking engine, and a food ordering system.</li>
-            <li>Applied Inheritance, Abstraction &amp; Polymorphism across <strong>10+ modules</strong> with cumulative score-based discount billing logic.</li>
-            <li>Implemented robust exception handling throughout the entire application.</li>
-          </ul>
-          <div class="proj-result">
-            <span class="result-icon">✅</span>
-            <span class="result-txt">Zero critical bugs · Production-quality Java practices</span>
-          </div>
-        </div>
-      </div>
-
+      <article class="proj-card sd d1">
+        <div class="proj-thumb pt2">
+          <div class="project-visual">
+            <span class="project-index">01 / BACKEND</span>
+            <div class="project-flow" aria-label="User login to FastAPI to MySQL"><span class="flow-node">User login</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">FastAPI</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">MySQL</span></div>
+            <span class="flow-caption">Project workflow</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <h3 class="proj-title">Employee Management Services</h3>
+          <div class="proj-stack">Python · FastAPI · MySQL · SQLAlchemy · OAuth 2.0 · JWT</div>
+          <ul class="proj-points"><li>Built a REST API backend for employee management using FastAPI, SQLAlchemy and MySQL.</li><li>Implemented GitHub OAuth login with verified email retrieval, account lookup and JWT generation.</li><li>Designed Admin, HR and Employee access workflows; explored Auth0 integration.</li></ul>
+          <div class="proj-result"><span class="result-txt">Authentication &amp; role-based workflows</span></div>
+        </div>
+      </article>
+<article class="proj-card sd d2">
+        <div class="proj-thumb pt1">
+          <div class="project-visual">
+            <span class="project-index">02 / BACKEND</span>
+            <div class="project-flow" aria-label="Client request to REST API to Orders DB"><span class="flow-node">Client request</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">REST API</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Orders DB</span></div>
+            <span class="flow-caption">Project workflow</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <h3 class="proj-title">Food Ordering REST API</h3>
+          <div class="proj-stack">Python · FastAPI · SQLAlchemy · MySQL · Alembic</div>
+          <ul class="proj-points"><li>Built restaurant, menu, cart and order data models with SQLAlchemy and MySQL.</li><li>Developed CRUD endpoints with filtering, search and pagination.</li><li>Implemented JWT authentication, GitHub OAuth and schema migrations using Alembic.</li></ul>
+          <div class="proj-result"><span class="result-txt">REST APIs &amp; database migrations</span></div>
+        </div>
+      </article>
+<article class="proj-card sd d3">
+        <div class="proj-thumb pt2">
+          <div class="project-visual">
+            <span class="project-index">03 / BACKEND</span>
+            <div class="project-flow" aria-label="Student UI to Django API to MySQL"><span class="flow-node">Student UI</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Django API</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">MySQL</span></div>
+            <span class="flow-caption">Project workflow</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <h3 class="proj-title">Student Management System</h3>
+          <div class="proj-stack">Python · Django REST Framework · MySQL · JavaScript</div>
+          <ul class="proj-points"><li>Built APIs for student, faculty, department, subject and attendance records.</li><li>Added JWT login, role-based permissions, validation, filtering and pagination.</li><li>Connected a simple HTML/CSS/JavaScript frontend to the API.</li></ul>
+          <div class="proj-result"><span class="result-txt">CRUD, access control &amp; attendance</span></div>
+        </div>
+      </article>
+<article class="proj-card sd d4">
+        <div class="proj-thumb pt1">
+          <div class="project-visual">
+            <span class="project-index">04 / COMPUTER VISION</span>
+            <div class="project-flow" aria-label="Video frames to YOLOv8 to Detection"><span class="flow-node">Video frames</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">YOLOv8</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Detection</span></div>
+            <span class="flow-caption">Project workflow</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <h3 class="proj-title">Road Damage Detection System</h3>
+          <div class="proj-stack">Python · YOLOv8 · OpenCV</div>
+          <ul class="proj-points"><li>Built a pipeline to identify potholes and crack patterns in live video.</li><li>Trained and fine-tuned YOLOv8 on a custom-labelled road damage dataset.</li><li>Reported detection accuracy: 85.6% on the project evaluation.</li></ul>
+          <div class="proj-result"><span class="result-txt">85.6% reported detection accuracy</span></div>
+        </div>
+      </article>
+<article class="proj-card sd d1">
+        <div class="proj-thumb pt2">
+          <div class="project-visual">
+            <span class="project-index">05 / JAVA</span>
+            <div class="project-flow" aria-label="Console input to Java modules to Results"><span class="flow-node">Console input</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Java modules</span><span class="flow-arrow" aria-hidden="true">→</span><span class="flow-node">Results</span></div>
+            <span class="flow-caption">Project workflow</span>
+          </div>
+        </div>
+        <div class="proj-body">
+          <h3 class="proj-title">Game-Hub Console Application</h3>
+          <div class="proj-stack">Java · OOP · Collections · Exception Handling</div>
+          <ul class="proj-points"><li>Designed a modular console application with mini-games, movie booking and food ordering.</li><li>Applied inheritance, abstraction, polymorphism and collections to organize the application.</li><li>Implemented score-based discount logic and exception handling.</li></ul>
+          <div class="proj-result"><span class="result-txt">Modular Java application</span></div>
+        </div>
+      </article>
     </div>
+    <div class="project-profile su"><a href="https://github.com/syed-khaja123" target="_blank" rel="noopener noreferrer" class="profile-link">Explore my GitHub profile →</a></div>
   </div>
 </section>
 
@@ -604,7 +697,7 @@ footer{background:#011e33;color:rgba(255,255,255,.4);text-align:center;padding:2
     <p class="sec-label su">Get In Touch</p>
     <h2 class="sec-title su d1">Let's <em>Connect</em></h2>
     <div class="bar su d1"></div>
-    <p class="contact-desc su d2">I'm actively seeking entry-level software engineering opportunities. Whether it's a job opening, collaboration, or just a conversation — I'd love to hear from you!</p>
+    <p class="contact-desc su d2">I'm open to entry-level backend, Python and AI engineering opportunities. Get in touch about a role, a project or a collaboration.</p>
     <div class="contact-grid su d3">
       <a href="mailto:syedkhajanayabrasool89@gmail.com" class="clink">
         <span class="clink-icon">✉️</span>
@@ -614,24 +707,37 @@ footer{background:#011e33;color:rgba(255,255,255,.4);text-align:center;padding:2
         <span class="clink-icon">📞</span>
         <div><div class="clink-label">Phone</div><div class="clink-val">+91 8074740905</div></div>
       </a>
-      <a href="https://www.linkedin.com/in/syed-khaja-nayab-rasool-6a5b37364/" target="_blank" class="clink">
+      <a href="https://www.linkedin.com/in/syed-khaja-nayab-rasool-6a5b37364/" target="_blank" rel="noopener noreferrer" class="clink">
         <span class="clink-icon">💼</span>
         <div><div class="clink-label">LinkedIn</div><div class="clink-val">syed-khaja-nayab-rasool</div></div>
       </a>
-      <a href="https://github.com/syed-khaja123" target="_blank" class="clink">
+      <a href="https://github.com/syed-khaja123" target="_blank" rel="noopener noreferrer" class="clink">
         <span class="clink-icon">🐙</span>
         <div><div class="clink-label">GitHub</div><div class="clink-val">My Github Profile</div></div>
       </a>
     </div>
-    <a href="https://www.linkedin.com/in/syed-khaja-nayab-rasool-6a5b37364/" target="_blank" class="btn btn-gold su d4">View LinkedIn Profile →</a>
+    <a href="https://www.linkedin.com/in/syed-khaja-nayab-rasool-6a5b37364/" target="_blank" rel="noopener noreferrer" class="btn btn-gold su d4">View LinkedIn Profile →</a>
   </div>
 </section>
 
 <footer>
-  <p>© 2025 Syed Khaja Nayab Rasool &nbsp;·&nbsp; Crafted with 🌊 in Hyderabad, India</p>
+  <p>© 2026 Syed Khaja Nayab Rasool &nbsp;·&nbsp; Crafted with 🌊 in Hyderabad, India</p>
 </footer>
 
 <script>
+/* Accessible mobile navigation */
+const navToggle=document.getElementById('navToggle');
+const navLinks=document.getElementById('navLinks');
+function setMenu(open){
+  navLinks.classList.toggle('is-open',open);
+  navToggle.setAttribute('aria-expanded',String(open));
+  navToggle.setAttribute('aria-label',open?'Close navigation':'Open navigation');
+}
+navToggle.addEventListener('click',()=>setMenu(!navLinks.classList.contains('is-open')));
+navLinks.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>setMenu(false)));
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&navLinks.classList.contains('is-open')){setMenu(false);navToggle.focus();}
+});
 /* NAV scroll */
 const nb=document.getElementById('navbar');
 window.addEventListener('scroll',()=>{nb.classList.toggle('scrolled',scrollY>60);});
