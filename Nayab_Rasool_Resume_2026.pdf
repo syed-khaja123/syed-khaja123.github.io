@@ -1,0 +1,77 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >>
+endobj
+6 0 obj
+<< /Length 4944 >>
+stream
+BT /F2 20 Tf 0.01 0.20 0.36 rg 1 0 0 1 42 803.00 Tm (SYED KHAJA NAYAB RASOOL) Tj ET
+BT /F2 12 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 772.52 Tm (Backend Developer | Python, FastAPI & Voice AI) Tj ET
+BT /F1 10.3 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 753.47 Tm (Hyderabad, India | +91 8074740905 | syedkhajanayabrasool89@gmail.com) Tj ET
+BT /F1 10.3 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 736.96 Tm (Portfolio: syed-khaja123.github.io | GitHub: github.com/syed-khaja123) Tj ET
+BT /F2 11.6 Tf 0.01 0.34 0.61 rg 1 0 0 1 42 714.10 Tm (PROFILE) Tj ET
+0.80 0.88 0.92 RG 0.6 w 42 700.13 m 553 700.13 l S
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 691.24 Tm (ECE graduate with hands-on Python and Java backend projects, REST API development, database integration) Tj ET
+BT /F1 10.6 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 675.24 Tm (and internship exposure to conversational Voice AI. Seeking entry-level software or AI engineering roles.) Tj ET
+BT /F2 11.6 Tf 0.01 0.34 0.61 rg 1 0 0 1 42 652.89 Tm (EXPERIENCE) Tj ET
+0.80 0.88 0.92 RG 0.6 w 42 638.92 m 553 638.92 l S
+BT /F2 11 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 630.03 Tm (Cashapona Technologies | Backend Developer Intern - Voice AI | Started Aug 2026) Tj ET
+BT /F1 10.3 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 613.52 Tm (- Worked on Python, FastAPI and Pipecat voice-agent applications; traced WebRTC, VAD, STT, LLM and TTS) Tj ET
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 598.28 Tm (workflows.) Tj ET
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 583.04 Tm (- Explored function calling, tool execution, conversation context, API integration and Docker.) Tj ET
+BT /F2 10.8 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 567.80 Tm (QSpiders | Full Stack Java Developer Trainee | Aug-Dec 2023) Tj ET
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 551.29 Tm (- Built Java applications using JDBC, MySQL and OOP; practised joins, subqueries and debugging.) Tj ET
+BT /F2 10.8 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 536.05 Tm (Pantech eLearning | Python Programmer Intern | May-Jun 2023) Tj ET
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 519.54 Tm (- Developed Python programs and automation scripts for data processing and problem solving.) Tj ET
+BT /F2 11.6 Tf 0.01 0.34 0.61 rg 1 0 0 1 42 497.95 Tm (SELECTED PROJECTS) Tj ET
+0.80 0.88 0.92 RG 0.6 w 42 483.98 m 553 483.98 l S
+BT /F2 10.8 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 475.09 Tm (Employee Management Services | FastAPI, SQLAlchemy, MySQL, OAuth 2.0, JWT) Tj ET
+BT /F1 10.2 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 459.85 Tm (Developed employee management APIs; integrated GitHub OAuth login, verified email lookup and JWT tokens;) Tj ET
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 444.61 Tm (explored Admin/HR/Employee access and Auth0.) Tj ET
+BT /F2 10.8 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 426.83 Tm (Food Ordering REST API | FastAPI, SQLAlchemy, MySQL, Alembic) Tj ET
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 411.59 Tm (Implemented restaurant, menu, cart and order models; CRUD, filtering, pagination, JWT and GitHub OAuth.) Tj ET
+BT /F2 10.8 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 393.81 Tm (Student Management System | Django REST Framework, MySQL) Tj ET
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 378.57 Tm (Built student, faculty and attendance APIs with role-based permissions, search, validation and pagination.) Tj ET
+BT /F2 10.8 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 360.79 Tm (Road Damage Detection | Python, YOLOv8, OpenCV) Tj ET
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 345.55 Tm (Built real-time pothole and crack detection; reported project detection accuracy of 85.6%.) Tj ET
+BT /F2 10.8 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 327.77 Tm (Game-Hub Console Application | Java, OOP, Collections) Tj ET
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 312.53 Tm (Designed modular mini-games, movie booking and food ordering with discount logic and exception handling.) Tj ET
+BT /F2 11.6 Tf 0.01 0.34 0.61 rg 1 0 0 1 42 288.40 Tm (TECHNICAL SKILLS) Tj ET
+0.80 0.88 0.92 RG 0.6 w 42 274.43 m 553 274.43 l S
+BT /F1 9.7 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 265.54 Tm (Languages: Python, Java, SQL | Backend: FastAPI, Django REST Framework, REST APIs, SQLAlchemy, JWT, OAuth) Tj ET
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 250.30 Tm (2.0) Tj ET
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 235.06 Tm (AI: Pipecat, WebRTC, STT/TTS, LLM tool calling, RAG fundamentals | Databases: MySQL, MongoDB) Tj ET
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 219.82 Tm (Tools: Git, GitHub, Postman, Swagger, Alembic, Docker fundamentals | Web: HTML, CSS, JavaScript basics) Tj ET
+BT /F2 11.6 Tf 0.01 0.34 0.61 rg 1 0 0 1 42 198.23 Tm (EDUCATION) Tj ET
+0.80 0.88 0.92 RG 0.6 w 42 184.26 m 553 184.26 l S
+BT /F2 11 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 175.37 Tm (B.Tech, Electronics & Communication Engineering | 2021-2025 | CGPA: 8.4/10) Tj ET
+BT /F1 10.5 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 158.86 Tm (Siddharth Institute of Engineering & Technology, Puttur) Tj ET
+BT /F1 10.4 Tf 0.10 0.19 0.25 rg 1 0 0 1 42 143.62 Tm (Intermediate: 97% | SSC: CGPA 10/10) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000000348 00000 n 
+0000000450 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5445
+%%EOF
